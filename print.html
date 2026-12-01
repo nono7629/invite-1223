@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>原木留白 × 芫荽體｜3 種文體邀請卡（A4 四合一）</title>
+  <title>原木留白 × 芫荽體｜3 種文體邀請卡（A4 四 / 六 / 八合一）</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Iansui&display=swap" rel="stylesheet">
@@ -24,7 +24,7 @@
       z-index: 100;
       background: #FCFBF7;
       border-bottom: 1px solid #D5CEC0;
-      padding: 12px 20px;
+      padding: 10px 18px;
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
@@ -34,11 +34,16 @@
     .toolbar-group {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 6px;
       align-items: center;
     }
+    .group-label {
+      font-size: 12.5px;
+      color: #6B655C;
+      margin-right: 2px;
+    }
     .btn {
-      padding: 7px 13px;
+      padding: 6px 12px;
       border: 1px solid #C8BEB0;
       background: #FAF8F4;
       color: #262421;
@@ -61,8 +66,8 @@
     }
     .btn-print:hover { background: #640014; }
     .url-input {
-      width: 260px;
-      padding: 7px 10px;
+      width: 245px;
+      padding: 6px 10px;
       border: 1px solid #C8BEB0;
       background: #FFFFFF;
       font-size: 13px;
@@ -71,7 +76,7 @@
     .subbar {
       background: #F4F0E8;
       border-bottom: 1px solid #DDD6C8;
-      padding: 8px 20px;
+      padding: 8px 18px;
       font-size: 13px;
       color: #5C564D;
       display: flex;
@@ -117,7 +122,7 @@
       border: 1px solid #DCD5C7;
     }
 
-    /* A4 4-up print mode */
+    /* A4 print mode */
     .a4-preview {
       width: 210mm;
       height: 297mm;
@@ -131,9 +136,19 @@
       width: 210mm;
       height: 297mm;
       display: grid;
+      overflow: hidden;
+    }
+    .a4-grid.layout-4 {
       grid-template-columns: 105mm 105mm;
       grid-template-rows: 148.5mm 148.5mm;
-      overflow: hidden;
+    }
+    .a4-grid.layout-6 {
+      grid-template-columns: 105mm 105mm;
+      grid-template-rows: repeat(3, 99mm);
+    }
+    .a4-grid.layout-8 {
+      grid-template-columns: 105mm 105mm;
+      grid-template-rows: repeat(4, 74.25mm);
     }
     .crop-overlay {
       position: absolute;
@@ -144,7 +159,7 @@
       z-index: 20;
     }
 
-    /* MUJI Wood Minimalist Card (A6: 105mm x 148.5mm) */
+    /* MUJI Wood Minimalist Card — 4-up A6 (105mm x 148.5mm) */
     .card {
       width: 105mm;
       height: 148.5mm;
@@ -282,6 +297,104 @@
       line-height: 1.15;
     }
 
+    /* 6-up Compact Card (105mm x 99mm) */
+    .card.card-6 {
+      width: 105mm;
+      height: 99mm;
+      padding: 4.5mm 6mm 4.2mm 6mm;
+    }
+    .card.card-6 .card-top { padding-bottom: 1.2mm; }
+    .card.card-6 .kicker { font-size: 8.2pt; }
+    .card.card-6 .date-pill { font-size: 8.8pt; }
+    .card.card-6 .headline {
+      font-size: 13.5pt;
+      line-height: 1.25;
+      margin-top: 1.6mm;
+    }
+    .card.card-6 .salutation {
+      margin-top: 1.4mm;
+      font-size: 10.2pt;
+      line-height: 1.3;
+    }
+    .card.card-6 .to-line {
+      display: inline;
+      font-size: 9.8pt;
+      margin-right: 0.8mm;
+    }
+    .card.card-6 .name-space { width: 20mm; }
+    .card.card-6 .body-copy {
+      margin-top: 1.4mm;
+      font-size: 9.4pt;
+      line-height: 1.4;
+    }
+    .card.card-6 .stanza { margin-bottom: 1.2mm; }
+    .card.card-6 .stanza:last-child { margin-bottom: 0; }
+    .card.card-6 .meta-section {
+      padding-top: 1.6mm;
+      gap: 2mm;
+    }
+    .card.card-6 .meta-list { line-height: 1.28; }
+    .card.card-6 .meta-row { margin-bottom: 0.8mm; }
+    .card.card-6 .meta-row:last-child { margin-bottom: 0; }
+    .card.card-6 .meta-label { font-size: 7.6pt; line-height: 1.1; }
+    .card.card-6 .meta-val { font-size: 8.8pt; }
+    .card.card-6 .qr-wrap { width: 18.8mm; }
+    .card.card-6 .qr-box { width: 17.8mm; height: 17.8mm; padding: 0.6mm; }
+    .card.card-6 .caption { font-size: 7pt; margin-top: 0.5mm; }
+
+    /* 8-up Pocket Card — A7 (105mm x 74.25mm) */
+    .card.card-8 {
+      width: 105mm;
+      height: 74.25mm;
+      padding: 2.8mm 5mm 2.8mm 5mm;
+    }
+    .card.card-8 .card-top { padding-bottom: 0.8mm; }
+    .card.card-8 .kicker { font-size: 7.2pt; }
+    .card.card-8 .date-pill { font-size: 7.6pt; }
+    .card.card-8 .headline {
+      font-size: 11pt;
+      line-height: 1.2;
+      margin-top: 0.9mm;
+    }
+    .card.card-8 .salutation {
+      margin-top: 0.7mm;
+      font-size: 8.6pt;
+      line-height: 1.22;
+    }
+    .card.card-8 .to-line {
+      display: inline;
+      font-size: 8.2pt;
+      margin-right: 0.6mm;
+    }
+    .card.card-8 .name-space { width: 16mm; }
+    .card.card-8 .body-copy {
+      margin-top: 0.8mm;
+      font-size: 7.5pt;
+      line-height: 1.24;
+    }
+    .card.card-8 .stanza { margin-bottom: 0.7mm; }
+    .card.card-8 .stanza:last-child { margin-bottom: 0; }
+    .card.card-8 .meta-section {
+      padding-top: 0.9mm;
+      gap: 1.8mm;
+    }
+    .card.card-8 .meta-list { line-height: 1.32; }
+    .card.card-8 .meta-row { margin-bottom: 0.45mm; }
+    .card.card-8 .meta-row:last-child { margin-bottom: 0; }
+    .card.card-8 .meta-label {
+      display: inline;
+      font-size: 7.3pt;
+      margin-right: 0.8mm;
+    }
+    .card.card-8 .meta-label::after { content: '：'; }
+    .card.card-8 .meta-val {
+      display: inline;
+      font-size: 7.6pt;
+    }
+    .card.card-8 .qr-wrap { width: 16.5mm; }
+    .card.card-8 .qr-box { width: 15.6mm; height: 15.6mm; padding: 0.45mm; }
+    .card.card-8 .caption { font-size: 6.2pt; margin-top: 0.4mm; }
+
     .hidden { display: none !important; }
 
     @media print {
@@ -307,6 +420,12 @@
       <button class="btn" id="btnPtt">A4列印｜PTT 溫暖體</button>
     </div>
     <div class="toolbar-group">
+      <span class="group-label">每張 A4：</span>
+      <button class="btn count-btn" data-count="4" id="count4Btn">4 張（A6）</button>
+      <button class="btn count-btn active" data-count="6" id="count6Btn">6 張（小卡）</button>
+      <button class="btn count-btn" data-count="8" id="count8Btn">8 張（口袋卡）</button>
+    </div>
+    <div class="toolbar-group">
       <input id="qrUrlInput" class="url-input" type="url" value="https://nono7629.github.io/invite-1223/?openExternalBrowser=1" placeholder="貼上行動頁網址（預設：忘年會邀請頁）">
       <button id="applyQrBtn" class="btn">更新 QR</button>
       <button id="printBtn" class="btn btn-print">列印 / 另存 A4 PDF</button>
@@ -321,13 +440,43 @@
   <div class="stage">
     <section id="compareView" class="compare-grid"></section>
     <section id="a4View" class="a4-preview hidden">
-      <main id="a4Grid" class="a4-grid"></main>
+      <main id="a4Grid" class="a4-grid layout-6"></main>
     </section>
   </div>
 
   <script>
     const DEFAULT_QR_SVG = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 69 69\" shape-rendering=\"crispEdges\" class=\"qr-svg\"><rect width=\"69\" height=\"69\" fill=\"#FFFFFF\"/><path d=\"M2,2h7v1h-7zM10,2h1v1h-1zM12,2h1v1h-1zM14,2h3v1h-3zM18,2h2v1h-2zM22,2h2v1h-2zM26,2h1v1h-1zM29,2h2v1h-2zM32,2h3v1h-3zM36,2h3v1h-3zM40,2h1v1h-1zM42,2h1v1h-1zM44,2h1v1h-1zM46,2h1v1h-1zM48,2h1v1h-1zM52,2h2v1h-2zM57,2h1v1h-1zM60,2h7v1h-7zM2,3h1v1h-1zM8,3h1v1h-1zM10,3h1v1h-1zM14,3h3v1h-3zM18,3h2v1h-2zM21,3h2v1h-2zM24,3h3v1h-3zM29,3h2v1h-2zM33,3h1v1h-1zM36,3h1v1h-1zM38,3h1v1h-1zM40,3h1v1h-1zM42,3h2v1h-2zM46,3h4v1h-4zM51,3h3v1h-3zM55,3h1v1h-1zM58,3h1v1h-1zM60,3h1v1h-1zM66,3h1v1h-1zM2,4h1v1h-1zM4,4h3v1h-3zM8,4h1v1h-1zM12,4h2v1h-2zM16,4h3v1h-3zM20,4h1v1h-1zM23,4h1v1h-1zM26,4h2v1h-2zM29,4h2v1h-2zM32,4h2v1h-2zM35,4h4v1h-4zM40,4h2v1h-2zM43,4h1v1h-1zM45,4h2v1h-2zM48,4h1v1h-1zM51,4h1v1h-1zM53,4h1v1h-1zM55,4h2v1h-2zM58,4h1v1h-1zM60,4h1v1h-1zM62,4h3v1h-3zM66,4h1v1h-1zM2,5h1v1h-1zM4,5h3v1h-3zM8,5h1v1h-1zM11,5h5v1h-5zM19,5h1v1h-1zM21,5h3v1h-3zM27,5h1v1h-1zM30,5h4v1h-4zM35,5h1v1h-1zM38,5h1v1h-1zM41,5h2v1h-2zM46,5h1v1h-1zM48,5h1v1h-1zM50,5h2v1h-2zM53,5h5v1h-5zM60,5h1v1h-1zM62,5h3v1h-3zM66,5h1v1h-1zM2,6h1v1h-1zM4,6h3v1h-3zM8,6h1v1h-1zM10,6h2v1h-2zM14,6h1v1h-1zM16,6h2v1h-2zM19,6h3v1h-3zM23,6h3v1h-3zM28,6h1v1h-1zM32,6h7v1h-7zM41,6h3v1h-3zM46,6h1v1h-1zM49,6h3v1h-3zM53,6h1v1h-1zM55,6h1v1h-1zM58,6h1v1h-1zM60,6h1v1h-1zM62,6h3v1h-3zM66,6h1v1h-1zM2,7h1v1h-1zM8,7h1v1h-1zM10,7h1v1h-1zM12,7h1v1h-1zM14,7h1v1h-1zM17,7h4v1h-4zM27,7h1v1h-1zM30,7h1v1h-1zM32,7h1v1h-1zM36,7h1v1h-1zM40,7h1v1h-1zM42,7h4v1h-4zM48,7h1v1h-1zM50,7h2v1h-2zM53,7h1v1h-1zM55,7h2v1h-2zM60,7h1v1h-1zM66,7h1v1h-1zM2,8h7v1h-7zM10,8h1v1h-1zM12,8h1v1h-1zM14,8h1v1h-1zM16,8h1v1h-1zM18,8h1v1h-1zM20,8h1v1h-1zM22,8h1v1h-1zM24,8h1v1h-1zM26,8h1v1h-1zM28,8h1v1h-1zM30,8h1v1h-1zM32,8h1v1h-1zM34,8h1v1h-1zM36,8h1v1h-1zM38,8h1v1h-1zM40,8h1v1h-1zM42,8h1v1h-1zM44,8h1v1h-1zM46,8h1v1h-1zM48,8h1v1h-1zM50,8h1v1h-1zM52,8h1v1h-1zM54,8h1v1h-1zM56,8h1v1h-1zM58,8h1v1h-1zM60,8h7v1h-7zM10,9h2v1h-2zM13,9h1v1h-1zM16,9h2v1h-2zM20,9h2v1h-2zM26,9h1v1h-1zM28,9h1v1h-1zM31,9h2v1h-2zM36,9h1v1h-1zM38,9h1v1h-1zM41,9h4v1h-4zM46,9h1v1h-1zM50,9h1v1h-1zM52,9h1v1h-1zM2,10h3v1h-3zM7,10h2v1h-2zM10,10h2v1h-2zM14,10h2v1h-2zM17,10h1v1h-1zM20,10h5v1h-5zM27,10h2v1h-2zM32,10h5v1h-5zM39,10h1v1h-1zM41,10h1v1h-1zM44,10h2v1h-2zM49,10h1v1h-1zM53,10h1v1h-1zM56,10h2v1h-2zM59,10h4v1h-4zM65,10h2v1h-2zM2,11h1v1h-1zM4,11h3v1h-3zM14,11h1v1h-1zM18,11h1v1h-1zM21,11h1v1h-1zM23,11h2v1h-2zM27,11h2v1h-2zM33,11h1v1h-1zM36,11h2v1h-2zM40,11h1v1h-1zM43,11h2v1h-2zM48,11h2v1h-2zM51,11h2v1h-2zM54,11h2v1h-2zM57,11h1v1h-1zM59,11h1v1h-1zM64,11h3v1h-3zM2,12h2v1h-2zM6,12h1v1h-1zM8,12h2v1h-2zM11,12h1v1h-1zM13,12h1v1h-1zM15,12h1v1h-1zM19,12h1v1h-1zM22,12h2v1h-2zM25,12h2v1h-2zM28,12h2v1h-2zM31,12h1v1h-1zM33,12h1v1h-1zM36,12h4v1h-4zM41,12h1v1h-1zM43,12h1v1h-1zM45,12h1v1h-1zM48,12h2v1h-2zM51,12h1v1h-1zM54,12h1v1h-1zM56,12h1v1h-1zM58,12h2v1h-2zM61,12h2v1h-2zM64,12h3v1h-3zM3,13h3v1h-3zM7,13h1v1h-1zM11,13h3v1h-3zM15,13h1v1h-1zM18,13h1v1h-1zM21,13h1v1h-1zM23,13h1v1h-1zM26,13h2v1h-2zM31,13h1v1h-1zM33,13h1v1h-1zM35,13h1v1h-1zM40,13h3v1h-3zM44,13h1v1h-1zM48,13h1v1h-1zM51,13h2v1h-2zM54,13h4v1h-4zM59,13h1v1h-1zM61,13h1v1h-1zM64,13h1v1h-1zM66,13h1v1h-1zM2,14h1v1h-1zM5,14h2v1h-2zM8,14h2v1h-2zM11,14h1v1h-1zM13,14h2v1h-2zM16,14h2v1h-2zM19,14h1v1h-1zM21,14h2v1h-2zM25,14h3v1h-3zM29,14h1v1h-1zM31,14h2v1h-2zM34,14h2v1h-2zM37,14h1v1h-1zM40,14h2v1h-2zM43,14h3v1h-3zM47,14h1v1h-1zM49,14h1v1h-1zM55,14h1v1h-1zM57,14h2v1h-2zM60,14h1v1h-1zM62,14h1v1h-1zM64,14h3v1h-3zM2,15h2v1h-2zM5,15h2v1h-2zM10,15h2v1h-2zM14,15h1v1h-1zM16,15h1v1h-1zM21,15h1v1h-1zM24,15h1v1h-1zM29,15h1v1h-1zM33,15h1v1h-1zM36,15h1v1h-1zM40,15h2v1h-2zM44,15h1v1h-1zM46,15h3v1h-3zM52,15h1v1h-1zM54,15h1v1h-1zM57,15h1v1h-1zM59,15h1v1h-1zM61,15h2v1h-2zM2,16h1v1h-1zM4,16h7v1h-7zM18,16h1v1h-1zM21,16h1v1h-1zM25,16h3v1h-3zM29,16h2v1h-2zM32,16h1v1h-1zM34,16h2v1h-2zM37,16h1v1h-1zM39,16h1v1h-1zM41,16h1v1h-1zM43,16h2v1h-2zM46,16h2v1h-2zM53,16h1v1h-1zM60,16h4v1h-4zM66,16h1v1h-1zM2,17h1v1h-1zM5,17h3v1h-3zM11,17h9v1h-9zM21,17h1v1h-1zM23,17h2v1h-2zM26,17h1v1h-1zM28,17h4v1h-4zM35,17h1v1h-1zM37,17h3v1h-3zM42,17h5v1h-5zM48,17h1v1h-1zM50,17h2v1h-2zM54,17h2v1h-2zM57,17h2v1h-2zM61,17h3v1h-3zM66,17h1v1h-1zM3,18h4v1h-4zM8,18h3v1h-3zM12,18h2v1h-2zM15,18h7v1h-7zM24,18h2v1h-2zM27,18h2v1h-2zM32,18h2v1h-2zM35,18h1v1h-1zM37,18h4v1h-4zM42,18h1v1h-1zM46,18h1v1h-1zM48,18h1v1h-1zM50,18h1v1h-1zM52,18h1v1h-1zM54,18h1v1h-1zM56,18h8v1h-8zM65,18h2v1h-2zM3,19h1v1h-1zM6,19h2v1h-2zM14,19h2v1h-2zM18,19h1v1h-1zM20,19h2v1h-2zM24,19h2v1h-2zM28,19h2v1h-2zM35,19h3v1h-3zM41,19h3v1h-3zM46,19h2v1h-2zM50,19h2v1h-2zM53,19h1v1h-1zM55,19h1v1h-1zM57,19h1v1h-1zM63,19h1v1h-1zM65,19h2v1h-2zM3,20h2v1h-2zM6,20h6v1h-6zM13,20h1v1h-1zM16,20h2v1h-2zM24,20h2v1h-2zM29,20h2v1h-2zM32,20h2v1h-2zM35,20h1v1h-1zM38,20h1v1h-1zM45,20h3v1h-3zM51,20h1v1h-1zM53,20h1v1h-1zM61,20h2v1h-2zM64,20h1v1h-1zM66,20h1v1h-1zM4,21h1v1h-1zM10,21h1v1h-1zM13,21h1v1h-1zM15,21h4v1h-4zM20,21h1v1h-1zM23,21h1v1h-1zM25,21h4v1h-4zM31,21h1v1h-1zM33,21h1v1h-1zM35,21h1v1h-1zM37,21h1v1h-1zM39,21h1v1h-1zM42,21h3v1h-3zM46,21h1v1h-1zM48,21h1v1h-1zM50,21h2v1h-2zM54,21h2v1h-2zM63,21h1v1h-1zM65,21h1v1h-1zM3,22h3v1h-3zM7,22h2v1h-2zM11,22h2v1h-2zM14,22h1v1h-1zM17,22h2v1h-2zM20,22h2v1h-2zM24,22h1v1h-1zM28,22h3v1h-3zM32,22h1v1h-1zM34,22h1v1h-1zM37,22h1v1h-1zM39,22h1v1h-1zM41,22h1v1h-1zM48,22h2v1h-2zM51,22h1v1h-1zM53,22h1v1h-1zM56,22h1v1h-1zM58,22h2v1h-2zM62,22h5v1h-5zM2,23h3v1h-3zM7,23h1v1h-1zM9,23h1v1h-1zM11,23h1v1h-1zM14,23h1v1h-1zM17,23h3v1h-3zM21,23h2v1h-2zM26,23h2v1h-2zM30,23h1v1h-1zM32,23h3v1h-3zM37,23h2v1h-2zM40,23h2v1h-2zM45,23h2v1h-2zM48,23h1v1h-1zM52,23h1v1h-1zM54,23h2v1h-2zM57,23h1v1h-1zM59,23h1v1h-1zM62,23h1v1h-1zM65,23h1v1h-1zM3,24h1v1h-1zM5,24h2v1h-2zM8,24h1v1h-1zM11,24h3v1h-3zM15,24h1v1h-1zM17,24h1v1h-1zM20,24h1v1h-1zM23,24h9v1h-9zM33,24h2v1h-2zM38,24h1v1h-1zM40,24h1v1h-1zM42,24h2v1h-2zM45,24h1v1h-1zM48,24h2v1h-2zM51,24h2v1h-2zM55,24h3v1h-3zM59,24h2v1h-2zM62,24h1v1h-1zM65,24h1v1h-1zM2,25h6v1h-6zM10,25h1v1h-1zM13,25h1v1h-1zM15,25h4v1h-4zM21,25h2v1h-2zM25,25h1v1h-1zM27,25h1v1h-1zM30,25h5v1h-5zM36,25h3v1h-3zM40,25h1v1h-1zM42,25h2v1h-2zM45,25h4v1h-4zM50,25h1v1h-1zM52,25h2v1h-2zM55,25h1v1h-1zM58,25h1v1h-1zM60,25h4v1h-4zM2,26h4v1h-4zM8,26h4v1h-4zM15,26h1v1h-1zM19,26h6v1h-6zM27,26h2v1h-2zM31,26h1v1h-1zM33,26h3v1h-3zM37,26h4v1h-4zM44,26h2v1h-2zM52,26h2v1h-2zM55,26h2v1h-2zM60,26h1v1h-1zM62,26h1v1h-1zM64,26h2v1h-2zM2,27h2v1h-2zM6,27h2v1h-2zM12,27h1v1h-1zM14,27h1v1h-1zM16,27h2v1h-2zM19,27h3v1h-3zM23,27h2v1h-2zM27,27h2v1h-2zM31,27h4v1h-4zM37,27h1v1h-1zM39,27h1v1h-1zM42,27h1v1h-1zM44,27h1v1h-1zM47,27h3v1h-3zM52,27h2v1h-2zM55,27h1v1h-1zM57,27h1v1h-1zM61,27h1v1h-1zM63,27h4v1h-4zM2,28h9v1h-9zM12,28h1v1h-1zM14,28h3v1h-3zM19,28h1v1h-1zM21,28h2v1h-2zM24,28h1v1h-1zM26,28h1v1h-1zM29,28h4v1h-4zM34,28h7v1h-7zM43,28h2v1h-2zM46,28h2v1h-2zM51,28h1v1h-1zM53,28h1v1h-1zM55,28h2v1h-2zM58,28h1v1h-1zM61,28h2v1h-2zM65,28h2v1h-2zM2,29h2v1h-2zM5,29h1v1h-1zM7,29h1v1h-1zM13,29h1v1h-1zM15,29h1v1h-1zM17,29h3v1h-3zM21,29h1v1h-1zM24,29h1v1h-1zM33,29h1v1h-1zM36,29h1v1h-1zM38,29h1v1h-1zM40,29h3v1h-3zM46,29h9v1h-9zM56,29h1v1h-1zM59,29h1v1h-1zM66,29h1v1h-1zM2,30h2v1h-2zM8,30h1v1h-1zM11,30h2v1h-2zM14,30h2v1h-2zM18,30h1v1h-1zM22,30h2v1h-2zM27,30h1v1h-1zM29,30h2v1h-2zM34,30h3v1h-3zM41,30h1v1h-1zM43,30h2v1h-2zM49,30h1v1h-1zM51,30h5v1h-5zM57,30h3v1h-3zM62,30h5v1h-5zM4,31h1v1h-1zM7,31h1v1h-1zM9,31h1v1h-1zM11,31h2v1h-2zM14,31h1v1h-1zM16,31h1v1h-1zM20,31h2v1h-2zM23,31h2v1h-2zM27,31h1v1h-1zM29,31h1v1h-1zM31,31h1v1h-1zM34,31h1v1h-1zM36,31h3v1h-3zM40,31h2v1h-2zM43,31h2v1h-2zM48,31h3v1h-3zM52,31h2v1h-2zM55,31h3v1h-3zM59,31h1v1h-1zM61,31h2v1h-2zM4,32h1v1h-1zM6,32h6v1h-6zM15,32h1v1h-1zM18,32h1v1h-1zM22,32h1v1h-1zM25,32h1v1h-1zM30,32h7v1h-7zM40,32h1v1h-1zM42,32h2v1h-2zM45,32h2v1h-2zM52,32h2v1h-2zM55,32h1v1h-1zM58,32h5v1h-5zM66,32h1v1h-1zM2,33h2v1h-2zM5,33h2v1h-2zM10,33h1v1h-1zM13,33h1v1h-1zM15,33h2v1h-2zM19,33h3v1h-3zM23,33h2v1h-2zM27,33h2v1h-2zM32,33h1v1h-1zM36,33h2v1h-2zM39,33h3v1h-3zM45,33h4v1h-4zM50,33h3v1h-3zM54,33h1v1h-1zM58,33h1v1h-1zM62,33h2v1h-2zM66,33h1v1h-1zM2,34h2v1h-2zM5,34h2v1h-2zM8,34h1v1h-1zM10,34h4v1h-4zM16,34h2v1h-2zM20,34h2v1h-2zM24,34h2v1h-2zM27,34h2v1h-2zM31,34h2v1h-2zM34,34h1v1h-1zM36,34h1v1h-1zM38,34h1v1h-1zM40,34h1v1h-1zM42,34h3v1h-3zM46,34h1v1h-1zM50,34h2v1h-2zM54,34h2v1h-2zM57,34h2v1h-2zM60,34h1v1h-1zM62,34h2v1h-2zM65,34h1v1h-1zM2,35h1v1h-1zM4,35h3v1h-3zM10,35h1v1h-1zM13,35h1v1h-1zM15,35h2v1h-2zM20,35h2v1h-2zM24,35h1v1h-1zM28,35h2v1h-2zM31,35h2v1h-2zM36,35h1v1h-1zM38,35h2v1h-2zM41,35h1v1h-1zM43,35h1v1h-1zM45,35h1v1h-1zM49,35h1v1h-1zM53,35h1v1h-1zM55,35h1v1h-1zM57,35h2v1h-2zM62,35h2v1h-2zM66,35h1v1h-1zM2,36h12v1h-12zM15,36h1v1h-1zM20,36h2v1h-2zM27,36h11v1h-11zM39,36h2v1h-2zM42,36h2v1h-2zM46,36h2v1h-2zM50,36h2v1h-2zM53,36h2v1h-2zM57,36h6v1h-6zM66,36h1v1h-1zM2,37h1v1h-1zM4,37h1v1h-1zM13,37h1v1h-1zM21,37h2v1h-2zM24,37h2v1h-2zM29,37h1v1h-1zM32,37h1v1h-1zM34,37h2v1h-2zM38,37h3v1h-3zM47,37h1v1h-1zM50,37h1v1h-1zM53,37h4v1h-4zM58,37h1v1h-1zM63,37h1v1h-1zM65,37h1v1h-1zM2,38h1v1h-1zM6,38h6v1h-6zM14,38h3v1h-3zM19,38h3v1h-3zM24,38h2v1h-2zM27,38h2v1h-2zM32,38h2v1h-2zM36,38h1v1h-1zM39,38h3v1h-3zM43,38h3v1h-3zM47,38h1v1h-1zM51,38h3v1h-3zM56,38h2v1h-2zM59,38h2v1h-2zM63,38h2v1h-2zM66,38h1v1h-1zM3,39h3v1h-3zM7,39h1v1h-1zM9,39h1v1h-1zM12,39h2v1h-2zM22,39h1v1h-1zM25,39h4v1h-4zM30,39h1v1h-1zM33,39h3v1h-3zM37,39h2v1h-2zM40,39h2v1h-2zM43,39h2v1h-2zM46,39h1v1h-1zM48,39h1v1h-1zM51,39h2v1h-2zM55,39h1v1h-1zM57,39h2v1h-2zM63,39h1v1h-1zM66,39h1v1h-1zM5,40h1v1h-1zM7,40h2v1h-2zM12,40h1v1h-1zM15,40h1v1h-1zM18,40h2v1h-2zM23,40h6v1h-6zM30,40h2v1h-2zM33,40h3v1h-3zM38,40h3v1h-3zM42,40h2v1h-2zM46,40h6v1h-6zM53,40h1v1h-1zM55,40h2v1h-2zM58,40h3v1h-3zM63,40h2v1h-2zM2,41h1v1h-1zM4,41h1v1h-1zM11,41h2v1h-2zM14,41h3v1h-3zM20,41h2v1h-2zM28,41h2v1h-2zM32,41h1v1h-1zM35,41h4v1h-4zM41,41h4v1h-4zM46,41h2v1h-2zM49,41h1v1h-1zM54,41h1v1h-1zM56,41h1v1h-1zM65,41h1v1h-1zM3,42h2v1h-2zM6,42h3v1h-3zM10,42h5v1h-5zM19,42h2v1h-2zM22,42h3v1h-3zM27,42h2v1h-2zM31,42h1v1h-1zM34,42h5v1h-5zM40,42h2v1h-2zM48,42h2v1h-2zM56,42h4v1h-4zM62,42h1v1h-1zM65,42h2v1h-2zM2,43h2v1h-2zM5,43h1v1h-1zM10,43h2v1h-2zM14,43h1v1h-1zM19,43h3v1h-3zM23,43h2v1h-2zM27,43h2v1h-2zM31,43h1v1h-1zM33,43h1v1h-1zM35,43h7v1h-7zM44,43h1v1h-1zM48,43h3v1h-3zM52,43h1v1h-1zM54,43h2v1h-2zM58,43h2v1h-2zM61,43h1v1h-1zM64,43h3v1h-3zM2,44h3v1h-3zM6,44h3v1h-3zM16,44h2v1h-2zM20,44h7v1h-7zM28,44h2v1h-2zM32,44h5v1h-5zM39,44h1v1h-1zM41,44h1v1h-1zM43,44h3v1h-3zM47,44h1v1h-1zM50,44h2v1h-2zM53,44h1v1h-1zM55,44h3v1h-3zM60,44h2v1h-2zM63,44h1v1h-1zM65,44h2v1h-2zM9,45h1v1h-1zM12,45h3v1h-3zM20,45h2v1h-2zM25,45h1v1h-1zM27,45h2v1h-2zM31,45h3v1h-3zM35,45h2v1h-2zM39,45h1v1h-1zM42,45h2v1h-2zM47,45h2v1h-2zM50,45h1v1h-1zM52,45h2v1h-2zM55,45h1v1h-1zM57,45h3v1h-3zM62,45h2v1h-2zM65,45h1v1h-1zM5,46h2v1h-2zM8,46h1v1h-1zM10,46h1v1h-1zM12,46h1v1h-1zM14,46h2v1h-2zM17,46h3v1h-3zM21,46h3v1h-3zM26,46h1v1h-1zM32,46h1v1h-1zM35,46h1v1h-1zM37,46h1v1h-1zM39,46h2v1h-2zM43,46h1v1h-1zM45,46h1v1h-1zM47,46h2v1h-2zM51,46h1v1h-1zM54,46h5v1h-5zM61,46h1v1h-1zM63,46h4v1h-4zM2,47h1v1h-1zM4,47h1v1h-1zM6,47h2v1h-2zM9,47h1v1h-1zM12,47h1v1h-1zM14,47h5v1h-5zM20,47h2v1h-2zM23,47h1v1h-1zM25,47h1v1h-1zM28,47h2v1h-2zM33,47h1v1h-1zM36,47h1v1h-1zM39,47h2v1h-2zM44,47h1v1h-1zM48,47h1v1h-1zM50,47h3v1h-3zM54,47h1v1h-1zM56,47h4v1h-4zM61,47h1v1h-1zM64,47h1v1h-1zM66,47h1v1h-1zM3,48h1v1h-1zM8,48h1v1h-1zM10,48h2v1h-2zM13,48h1v1h-1zM17,48h1v1h-1zM21,48h1v1h-1zM24,48h1v1h-1zM26,48h1v1h-1zM30,48h1v1h-1zM34,48h1v1h-1zM36,48h4v1h-4zM41,48h1v1h-1zM43,48h3v1h-3zM47,48h3v1h-3zM51,48h1v1h-1zM53,48h2v1h-2zM57,48h4v1h-4zM63,48h2v1h-2zM66,48h1v1h-1zM5,49h1v1h-1zM7,49h1v1h-1zM10,49h1v1h-1zM13,49h2v1h-2zM16,49h4v1h-4zM21,49h1v1h-1zM23,49h3v1h-3zM27,49h4v1h-4zM42,49h3v1h-3zM46,49h2v1h-2zM49,49h2v1h-2zM52,49h1v1h-1zM54,49h1v1h-1zM56,49h1v1h-1zM58,49h5v1h-5zM65,49h1v1h-1zM5,50h1v1h-1zM8,50h1v1h-1zM11,50h2v1h-2zM14,50h1v1h-1zM16,50h1v1h-1zM20,50h2v1h-2zM24,50h1v1h-1zM28,50h1v1h-1zM31,50h6v1h-6zM38,50h1v1h-1zM42,50h3v1h-3zM46,50h2v1h-2zM50,50h1v1h-1zM54,50h1v1h-1zM56,50h3v1h-3zM60,50h1v1h-1zM62,50h2v1h-2zM65,50h2v1h-2zM2,51h1v1h-1zM5,51h1v1h-1zM9,51h1v1h-1zM11,51h2v1h-2zM14,51h2v1h-2zM17,51h1v1h-1zM20,51h1v1h-1zM24,51h2v1h-2zM27,51h3v1h-3zM32,51h1v1h-1zM35,51h3v1h-3zM39,51h1v1h-1zM41,51h3v1h-3zM45,51h1v1h-1zM47,51h1v1h-1zM51,51h1v1h-1zM53,51h2v1h-2zM58,51h2v1h-2zM61,51h1v1h-1zM64,51h1v1h-1zM66,51h1v1h-1zM4,52h2v1h-2zM8,52h1v1h-1zM16,52h3v1h-3zM22,52h1v1h-1zM24,52h1v1h-1zM28,52h4v1h-4zM35,52h3v1h-3zM39,52h1v1h-1zM41,52h3v1h-3zM46,52h1v1h-1zM49,52h1v1h-1zM51,52h3v1h-3zM57,52h2v1h-2zM60,52h1v1h-1zM62,52h1v1h-1zM64,52h1v1h-1zM66,52h1v1h-1zM2,53h2v1h-2zM5,53h1v1h-1zM7,53h1v1h-1zM9,53h1v1h-1zM11,53h2v1h-2zM14,53h1v1h-1zM16,53h1v1h-1zM20,53h2v1h-2zM25,53h1v1h-1zM28,53h2v1h-2zM32,53h1v1h-1zM34,53h1v1h-1zM36,53h3v1h-3zM42,53h2v1h-2zM45,53h1v1h-1zM48,53h1v1h-1zM52,53h1v1h-1zM54,53h3v1h-3zM58,53h1v1h-1zM61,53h1v1h-1zM63,53h1v1h-1zM65,53h2v1h-2zM2,54h2v1h-2zM6,54h3v1h-3zM13,54h4v1h-4zM23,54h4v1h-4zM28,54h2v1h-2zM31,54h1v1h-1zM33,54h1v1h-1zM35,54h1v1h-1zM37,54h1v1h-1zM44,54h2v1h-2zM49,54h1v1h-1zM51,54h2v1h-2zM56,54h4v1h-4zM63,54h4v1h-4zM2,55h1v1h-1zM5,55h3v1h-3zM9,55h1v1h-1zM13,55h1v1h-1zM15,55h2v1h-2zM22,55h3v1h-3zM26,55h1v1h-1zM29,55h2v1h-2zM37,55h1v1h-1zM39,55h4v1h-4zM44,55h2v1h-2zM47,55h2v1h-2zM50,55h1v1h-1zM52,55h4v1h-4zM58,55h1v1h-1zM60,55h1v1h-1zM65,55h2v1h-2zM4,56h2v1h-2zM7,56h4v1h-4zM13,56h1v1h-1zM16,56h1v1h-1zM18,56h7v1h-7zM26,56h3v1h-3zM30,56h1v1h-1zM32,56h1v1h-1zM34,56h2v1h-2zM39,56h1v1h-1zM45,56h1v1h-1zM47,56h1v1h-1zM50,56h2v1h-2zM53,56h1v1h-1zM55,56h2v1h-2zM60,56h4v1h-4zM65,56h2v1h-2zM2,57h1v1h-1zM5,57h1v1h-1zM9,57h2v1h-2zM13,57h3v1h-3zM17,57h1v1h-1zM20,57h1v1h-1zM22,57h1v1h-1zM25,57h2v1h-2zM28,57h5v1h-5zM34,57h1v1h-1zM36,57h2v1h-2zM39,57h1v1h-1zM41,57h1v1h-1zM44,57h1v1h-1zM46,57h1v1h-1zM49,57h8v1h-8zM58,57h1v1h-1zM66,57h1v1h-1zM3,58h2v1h-2zM6,58h1v1h-1zM8,58h3v1h-3zM14,58h1v1h-1zM16,58h1v1h-1zM19,58h6v1h-6zM26,58h3v1h-3zM31,58h7v1h-7zM39,58h1v1h-1zM41,58h1v1h-1zM45,58h5v1h-5zM53,58h2v1h-2zM57,58h6v1h-6zM66,58h1v1h-1zM10,59h1v1h-1zM12,59h4v1h-4zM19,59h3v1h-3zM25,59h1v1h-1zM27,59h2v1h-2zM32,59h1v1h-1zM36,59h3v1h-3zM40,59h5v1h-5zM46,59h1v1h-1zM48,59h2v1h-2zM51,59h2v1h-2zM54,59h2v1h-2zM58,59h1v1h-1zM62,59h2v1h-2zM65,59h2v1h-2zM2,60h7v1h-7zM11,60h1v1h-1zM15,60h1v1h-1zM17,60h2v1h-2zM21,60h1v1h-1zM23,60h2v1h-2zM28,60h2v1h-2zM31,60h2v1h-2zM34,60h1v1h-1zM36,60h4v1h-4zM42,60h2v1h-2zM45,60h4v1h-4zM50,60h2v1h-2zM55,60h2v1h-2zM58,60h1v1h-1zM60,60h1v1h-1zM62,60h5v1h-5zM2,61h1v1h-1zM8,61h1v1h-1zM10,61h1v1h-1zM13,61h1v1h-1zM15,61h2v1h-2zM20,61h1v1h-1zM22,61h2v1h-2zM27,61h1v1h-1zM30,61h3v1h-3zM36,61h3v1h-3zM40,61h2v1h-2zM44,61h1v1h-1zM47,61h1v1h-1zM49,61h2v1h-2zM52,61h2v1h-2zM56,61h3v1h-3zM62,61h2v1h-2zM66,61h1v1h-1zM2,62h1v1h-1zM4,62h3v1h-3zM8,62h1v1h-1zM14,62h1v1h-1zM18,62h2v1h-2zM22,62h1v1h-1zM27,62h1v1h-1zM29,62h1v1h-1zM31,62h7v1h-7zM39,62h3v1h-3zM43,62h3v1h-3zM47,62h1v1h-1zM49,62h1v1h-1zM52,62h1v1h-1zM54,62h3v1h-3zM58,62h7v1h-7zM66,62h1v1h-1zM2,63h1v1h-1zM4,63h3v1h-3zM8,63h1v1h-1zM11,63h2v1h-2zM14,63h3v1h-3zM19,63h3v1h-3zM24,63h1v1h-1zM29,63h1v1h-1zM32,63h2v1h-2zM36,63h2v1h-2zM40,63h3v1h-3zM44,63h2v1h-2zM47,63h2v1h-2zM52,63h2v1h-2zM56,63h1v1h-1zM58,63h1v1h-1zM61,63h4v1h-4zM2,64h1v1h-1zM4,64h3v1h-3zM8,64h1v1h-1zM10,64h2v1h-2zM15,64h1v1h-1zM18,64h4v1h-4zM26,64h1v1h-1zM28,64h2v1h-2zM31,64h1v1h-1zM34,64h3v1h-3zM38,64h2v1h-2zM46,64h2v1h-2zM49,64h1v1h-1zM52,64h3v1h-3zM57,64h6v1h-6zM65,64h2v1h-2zM2,65h1v1h-1zM8,65h1v1h-1zM10,65h2v1h-2zM15,65h1v1h-1zM19,65h1v1h-1zM22,65h1v1h-1zM25,65h4v1h-4zM35,65h1v1h-1zM40,65h1v1h-1zM42,65h1v1h-1zM45,65h2v1h-2zM50,65h1v1h-1zM55,65h3v1h-3zM59,65h1v1h-1zM62,65h1v1h-1zM2,66h7v1h-7zM10,66h1v1h-1zM13,66h2v1h-2zM20,66h2v1h-2zM24,66h1v1h-1zM28,66h1v1h-1zM32,66h1v1h-1zM34,66h1v1h-1zM36,66h1v1h-1zM38,66h3v1h-3zM42,66h1v1h-1zM44,66h1v1h-1zM46,66h1v1h-1zM48,66h1v1h-1zM50,66h1v1h-1zM54,66h1v1h-1zM56,66h3v1h-3zM60,66h1v1h-1zM66,66h1v1h-1z\" fill=\"#2C2A27\"/></svg>";
-    const CROP_SVG = "\n<svg class=\"crop-overlay\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 297\" preserveAspectRatio=\"none\">\n  <!-- Center cross trim guides -->\n  <line x1=\"105\" y1=\"0\" x2=\"105\" y2=\"7\" stroke=\"#A8A196\" stroke-width=\"0.28\"/>\n  <line x1=\"105\" y1=\"290\" x2=\"105\" y2=\"297\" stroke=\"#A8A196\" stroke-width=\"0.28\"/>\n  <line x1=\"0\" y1=\"148.5\" x2=\"7\" y2=\"148.5\" stroke=\"#A8A196\" stroke-width=\"0.28\"/>\n  <line x1=\"203\" y1=\"148.5\" x2=\"210\" y2=\"148.5\" stroke=\"#A8A196\" stroke-width=\"0.28\"/>\n  <!-- Center intersection crosshair -->\n  <line x1=\"100\" y1=\"148.5\" x2=\"110\" y2=\"148.5\" stroke=\"#A8A196\" stroke-width=\"0.28\"/>\n  <line x1=\"105\" y1=\"143.5\" x2=\"105\" y2=\"153.5\" stroke=\"#A8A196\" stroke-width=\"0.28\"/>\n  <!-- Faint dashed cut lines -->\n  <line x1=\"105\" y1=\"8\" x2=\"105\" y2=\"142.5\" stroke=\"#CFC8BC\" stroke-width=\"0.2\" stroke-dasharray=\"1.8,2.2\"/>\n  <line x1=\"105\" y1=\"154.5\" x2=\"105\" y2=\"289\" stroke=\"#CFC8BC\" stroke-width=\"0.2\" stroke-dasharray=\"1.8,2.2\"/>\n  <line x1=\"8\" y1=\"148.5\" x2=\"99\" y2=\"148.5\" stroke=\"#CFC8BC\" stroke-width=\"0.2\" stroke-dasharray=\"1.8,2.2\"/>\n  <line x1=\"111\" y1=\"148.5\" x2=\"202\" y2=\"148.5\" stroke=\"#CFC8BC\" stroke-width=\"0.2\" stroke-dasharray=\"1.8,2.2\"/>\n</svg>\n";
+
+    function buildCropSvg(count) {
+      const rows = count / 2;
+      const rowHeight = 297 / rows;
+      const ys = [];
+      for (let i = 1; i < rows; i++) ys.push(Number((i * rowHeight).toFixed(2)));
+
+      const lines = [
+        `<line x1="105" y1="0" x2="105" y2="6" stroke="#A8A196" stroke-width="0.28"/>`,
+        `<line x1="105" y1="291" x2="105" y2="297" stroke="#A8A196" stroke-width="0.28"/>`
+      ];
+
+      ys.forEach(y => {
+        lines.push(`<line x1="0" y1="${y}" x2="6" y2="${y}" stroke="#A8A196" stroke-width="0.28"/>`);
+        lines.push(`<line x1="204" y1="${y}" x2="210" y2="${y}" stroke="#A8A196" stroke-width="0.28"/>`);
+        lines.push(`<line x1="100" y1="${y}" x2="110" y2="${y}" stroke="#A8A196" stroke-width="0.28"/>`);
+        lines.push(`<line x1="105" y1="${(y - 4.5).toFixed(2)}" x2="105" y2="${(y + 4.5).toFixed(2)}" stroke="#A8A196" stroke-width="0.28"/>`);
+        lines.push(`<line x1="7" y1="${y}" x2="99" y2="${y}" stroke="#CFC8BC" stroke-width="0.2" stroke-dasharray="1.8,2.2"/>`);
+        lines.push(`<line x1="111" y1="${y}" x2="203" y2="${y}" stroke="#CFC8BC" stroke-width="0.2" stroke-dasharray="1.8,2.2"/>`);
+      });
+
+      const vBounds = [0, ...ys, 297];
+      for (let i = 0; i < vBounds.length - 1; i++) {
+        const y1 = i === 0 ? 7 : vBounds[i] + 5.5;
+        const y2 = i === vBounds.length - 2 ? 290 : vBounds[i + 1] - 5.5;
+        lines.push(`<line x1="105" y1="${y1.toFixed(2)}" x2="105" y2="${y2.toFixed(2)}" stroke="#CFC8BC" stroke-width="0.2" stroke-dasharray="1.8,2.2"/>`);
+      }
+
+      return `<svg class="crop-overlay" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 297" preserveAspectRatio="none">${lines.join('')}</svg>`;
+    }
+
     const VERSIONS = [{"id": "poem", "name": "版本 1｜新詩體", "desc": "留白呼吸・短句斷行最有詩意", "headline": "辛苦了，這晚換我們<br>照顧您的胃！", "body_html": "\n          <p class=\"stanza\">\n            這一年，<br>\n            在<strong>門診</strong>與<strong>開刀房</strong>之間<br>\n            謝謝您的照顧與神救援，<br>\n            有您在，我們都很安心。\n          </p>\n          <p class=\"stanza\">\n            12/23 晚上，門診與刀房聯手小聚<br>\n            沒有繁瑣流程，<br>\n            只有美食與好心情，<br>\n            期待您的光臨！\n          </p>\n        "}, {"id": "prose", "name": "版本 2｜溫潤散文體", "desc": "書信語氣・自然頓挫優雅大方", "headline": "辛苦了，這晚換我們<br>照顧您的胃！", "body_html": "\n          <p class=\"stanza\">\n            感謝這一年來，<br>\n            在<strong>門診</strong>與<strong>開刀房</strong>的照顧與神救援，<br>\n            有您在，我們總是很安心。\n          </p>\n          <p class=\"stanza\">\n            12/23 晚上，門診與刀房聯手舉辦一場小聚，<br>\n            沒有繁瑣的流程，只有美食和好心情。<br>\n            誠摯期待您的光臨！\n          </p>\n        "}, {"id": "ptt", "name": "版本 3｜PTT 溫暖體", "desc": "俐落短句・親切自然會心一笑", "headline": "辛苦了，這晚換我們<br>照顧您的胃！", "body_html": "\n          <p class=\"stanza\">\n            這一年在<strong>門診</strong>跟<strong>開刀房</strong>，<br>\n            多虧有您的照顧與各種神救援，<br>\n            有您在真的超安心！\n          </p>\n          <p class=\"stanza\">\n            12/23 晚上，門診＆刀房聯手揪一局：<br>\n            沒有繁瑣流程，<br>\n            只有美食跟好心情，<br>\n            就等您一起來開飯！\n          </p>\n        "}];
 
     // Pure-JS ISO/IEC 18004 QR Encoder (Byte Mode, ECC L, Versions 1-10)
@@ -462,19 +611,28 @@
     })();
 
     const DEFAULT_PAGE_URL = 'https://nono7629.github.io/invite-1223/?openExternalBrowser=1';
+    const COUNT_META = {
+      4: { label: '四合一（105×148.5mm A6）' },
+      6: { label: '六合一（105×99mm 小卡）' },
+      8: { label: '八合一（105×74.25mm 口袋卡）' }
+    };
     let currentMode = 'compare';
     let currentCopy = 'poem';
+    let currentCount = 6;
     let currentQrSvg = QR(DEFAULT_PAGE_URL);
 
-    function buildCard(v) {
+    function buildCard(v, count) {
+      const cardCls = count === 4 ? 'card' : `card card-${count}`;
+      const headline = count === 4 ? v.headline : v.headline.replace(/<br\s*\/?>/gi, '');
+      const venue = count === 8 ? '<strong>開飯川食堂</strong>（中友A棟11樓）' : '<strong>開飯川食堂</strong>（中友百貨A棟11樓）';
       return `
-        <article class="card">
+        <article class="${cardCls}">
           <div class="card-upper">
             <div class="card-top">
               <span class="kicker">忘年會小聚邀請</span>
               <span class="date-pill">12.23 WED</span>
             </div>
-            <h1 class="headline">${v.headline}</h1>
+            <h1 class="headline">${headline}</h1>
             <div class="salutation">
               <span class="to-line">致</span>
               <span class="name-space" aria-label="醫師姓名手寫留白"></span>醫師：
@@ -489,7 +647,7 @@
               </div>
               <div class="meta-row">
                 <span class="meta-label">- 地點</span>
-                <span class="meta-val"><strong>開飯川食堂</strong>（中友百貨A棟11樓）</span>
+                <span class="meta-val">${venue}</span>
               </div>
               <div class="meta-row">
                 <span class="meta-label">。 主辦單位</span>
@@ -512,7 +670,8 @@
       const statusText = document.getElementById('statusText');
 
       const activeVer = VERSIONS.find(v => v.id === currentCopy) || VERSIONS[0];
-      a4Grid.innerHTML = CROP_SVG + buildCard(activeVer).repeat(4);
+      a4Grid.className = `a4-grid layout-${currentCount}`;
+      a4Grid.innerHTML = buildCropSvg(currentCount) + buildCard(activeVer, currentCount).repeat(currentCount);
 
       if (currentMode === 'compare') {
         compareEl.classList.remove('hidden');
@@ -521,21 +680,21 @@
           <div class="compare-item">
             <div class="compare-label">
               <div><strong>${v.name}</strong><br><span>${v.desc}</span></div>
-              <button class="btn" onclick="selectA4('${v.id}')">選這款列印 A4</button>
+              <button class="btn" onclick="selectA4('${v.id}')">選這款列印 A4（${currentCount}張）</button>
             </div>
-            <div class="compare-card-wrap">${buildCard(v)}</div>
+            <div class="compare-card-wrap">${buildCard(v, currentCount)}</div>
           </div>
         `).join('');
-        statusText.textContent = '目前顯示：原木留白 × 芫荽體（Iansui）三種文體並排比較，點擊「選這款列印 A4」即可切換四合一滿版。';
+        statusText.textContent = `目前顯示：${COUNT_META[currentCount].label} 三種文體並排比較，點擊「選這款列印 A4」即可切換整頁排版。`;
       } else {
         compareEl.classList.add('hidden');
         a4View.classList.remove('hidden');
-        statusText.textContent = `目前預覽 A4 四合一列印版：${activeVer.name}（${activeVer.desc}），按右上角即可列印或另存 PDF。`;
+        statusText.textContent = `目前預覽 A4 ${COUNT_META[currentCount].label}：${activeVer.name}（${activeVer.desc}），按右上角即可列印或另存 PDF。`;
       }
     }
 
     function setActiveBtn(id) {
-      document.querySelectorAll('.toolbar .btn:not(.btn-print):not(#applyQrBtn)').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.toolbar .btn:not(.btn-print):not(#applyQrBtn):not(.count-btn)').forEach(b => b.classList.remove('active'));
       document.getElementById(id).classList.add('active');
     }
 
@@ -555,6 +714,15 @@
     document.getElementById('btnPoem').addEventListener('click', () => selectA4('poem'));
     document.getElementById('btnProse').addEventListener('click', () => selectA4('prose'));
     document.getElementById('btnPtt').addEventListener('click', () => selectA4('ptt'));
+
+    document.querySelectorAll('.count-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        currentCount = parseInt(btn.dataset.count, 10);
+        document.querySelectorAll('.count-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        render();
+      });
+    });
 
     document.getElementById('applyQrBtn').addEventListener('click', () => {
       const val = document.getElementById('qrUrlInput').value.trim();
