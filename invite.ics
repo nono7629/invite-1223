@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OPD-OR-Nursing//YearEndParty2026//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:Asia/Taipei
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:yearend-20261223-kaifun-chungyo@opd-or
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Asia/Taipei:20261223T180000
+DTEND;TZID=Asia/Taipei:20261223T203000
+SUMMARY:門診＆開刀房 忘年會小聚
+LOCATION:開飯川食堂 中友店（臺中市北區三民路三段161號 A棟11樓）
+DESCRIPTION:辛苦了，這晚換我們照顧您的胃！\n主辦單位：門診＆開刀房全體護理師\nGoogle 地圖：https://www.google.com/maps/search/?api=1&query=Kaifun+Chungyo&query_place_id=ChIJU8g38Qw9aTQRmqLb_P6M5R8
+URL:https://www.google.com/maps/search/?api=1&query=Kaifun+Chungyo&query_place_id=ChIJU8g38Qw9aTQRmqLb_P6M5R8
+BEGIN:VALARM
+TRIGGER:-PT1H
+ACTION:DISPLAY
+DESCRIPTION:提醒：晚上6:00 開飯川食堂（中友百貨A棟11樓）忘年會小聚
+END:VALARM
+END:VEVENT
+END:VCALENDAR
