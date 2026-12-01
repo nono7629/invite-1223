@@ -307,7 +307,7 @@
       <button class="btn" id="btnPtt">A4列印｜PTT 溫暖體</button>
     </div>
     <div class="toolbar-group">
-      <input id="qrUrlInput" class="url-input" type="url" value="https://nono7629.github.io/invite-1223/" placeholder="貼上行動頁網址（預設：忘年會邀請頁）">
+      <input id="qrUrlInput" class="url-input" type="url" value="https://nono7629.github.io/invite-1223/?openExternalBrowser=1" placeholder="貼上行動頁網址（預設：忘年會邀請頁）">
       <button id="applyQrBtn" class="btn">更新 QR</button>
       <button id="printBtn" class="btn btn-print">列印 / 另存 A4 PDF</button>
     </div>
@@ -461,7 +461,7 @@
       };
     })();
 
-    const DEFAULT_PAGE_URL = 'https://nono7629.github.io/invite-1223/';
+    const DEFAULT_PAGE_URL = 'https://nono7629.github.io/invite-1223/?openExternalBrowser=1';
     let currentMode = 'compare';
     let currentCopy = 'poem';
     let currentQrSvg = QR(DEFAULT_PAGE_URL);
